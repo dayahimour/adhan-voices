@@ -28,5 +28,10 @@
     "CA": 0,
     "US": 0
   },
+  "ramadan_confirmed": {
+    "hijri_year": 1448,
+    "countries": {},
+    "default_first_day": ""
+  },
   "announcements": []
 }

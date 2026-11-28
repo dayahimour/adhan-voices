@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "voice": "Rawi (ElevenLabs eleven_v4)",
  "lang": {
   "ar": {
@@ -280,17 +280,21 @@
      "size": 24990,
      "sha1": "491f85c5a5aea97e5a7fa71b2fe8b349ab5c57c7"
     },
+    "ramadan_eve": {
+     "size": 51876,
+     "sha1": "f69f43bfd99d66b234c13855b43c5f8c624063a7"
+    },
     "salawat_1": {
      "size": 13174,
      "sha1": "f09b02207596ff735a6b86eb3c0acb72a2b7f56f"
     },
     "salawat_2": {
-     "size": 27283,
-     "sha1": "4d526b03ca5ed7904eb9b7b724e0fcc3866496eb"
+     "size": 15161,
+     "sha1": "96973834f8788665cebc4e2212362cca749d017c"
     },
     "salawat_3": {
-     "size": 32245,
-     "sha1": "15a3239a7de6faf897a02c5a574e913fc5b9bcfa"
+     "size": 16853,
+     "sha1": "cafb1d560d76d5c107bc990dd270a929c3cb64ba"
     },
     "salawat_4": {
      "size": 19363,
@@ -299,6 +303,14 @@
     "salawat_5": {
      "size": 13419,
      "sha1": "1aa9a090da428e587170b586154e3138a611c2c0"
+    },
+    "salawat_6": {
+     "size": 18780,
+     "sha1": "3c0062671eee734d1c0a76bebac2845c65f40b79"
+    },
+    "salawat_7": {
+     "size": 24980,
+     "sha1": "3e846fb94d352d252a72ee8825567fc562749205"
     },
     "soon_asr": {
      "size": 18970,

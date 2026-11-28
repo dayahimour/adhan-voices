@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "voice": "Rawi (ElevenLabs eleven_v4)",
  "lang": {
   "ar": {
@@ -291,6 +291,14 @@
     "salawat_3": {
      "size": 32245,
      "sha1": "15a3239a7de6faf897a02c5a574e913fc5b9bcfa"
+    },
+    "salawat_4": {
+     "size": 19363,
+     "sha1": "9de27e6d94d6e70c2972dd1f18d4e536a2fb08fa"
+    },
+    "salawat_5": {
+     "size": 13419,
+     "sha1": "1aa9a090da428e587170b586154e3138a611c2c0"
     },
     "soon_asr": {
      "size": 18970,

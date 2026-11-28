@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "voice": "Rawi (ElevenLabs eleven_v4)",
  "lang": {
   "ar": {
@@ -123,6 +123,26 @@
     "imsak": {
      "size": 27119,
      "sha1": "d61b1e6cf2e1c9e024c9beb3a4adc7cdc614aced"
+    },
+    "iqama_asr": {
+     "size": 25207,
+     "sha1": "01e27f1863f8823e2fed14745addb5d35a6efa31"
+    },
+    "iqama_dhuhr": {
+     "size": 25125,
+     "sha1": "1b82bf9ab7d74de0bdfe6971aa874532c90e9fcd"
+    },
+    "iqama_fajr": {
+     "size": 25498,
+     "sha1": "9f202a34c841c911927e9dbe130769c20817dca7"
+    },
+    "iqama_isha": {
+     "size": 25631,
+     "sha1": "f704a79814418e6dfb15b216ea4c38730e074aa9"
+    },
+    "iqama_maghrib": {
+     "size": 25637,
+     "sha1": "f0ccadd342935d40ebfff24c7f33edec621b8f8a"
     },
     "kahf": {
      "size": 71035,

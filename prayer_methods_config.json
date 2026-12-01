@@ -1,5 +1,19 @@
 {
-  "version": 1,
-  "updated_at": "2026-11-19",
-  "methods": {}
+  "version": 2,
+  "updated_at": "2026-12-01",
+  "methods": {},
+  "zones": [
+    {
+      "id": "dz_algiers_2026_12",
+      "name": "ولاية الجزائر",
+      "lat": 36.7538,
+      "lng": 3.0588,
+      "radius_km": 28,
+      "snap_coords": true,
+      "notice_title": "تم تدقيق مواقيت ولاية الجزائر",
+      "notice_body": "تم ضبط توقيت الأذان في ولاية الجزائر وضواحيها ليطابق الرزنامة الرسمية لوزارة الشؤون الدينية والأوقاف تلقائياً.",
+      "notice_title_en": "Algiers Prayer Times Refined",
+      "notice_body_en": "Adhan times across Wilaya of Algiers have been aligned automatically with the official Algiers calendar."
+    }
+  ]
 }
